@@ -1,2 +1,0 @@
-# ArnowaComplianceHint
-Job test task
