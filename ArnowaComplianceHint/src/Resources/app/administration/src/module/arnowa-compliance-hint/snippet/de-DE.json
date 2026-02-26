@@ -1,0 +1,11 @@
+{
+    "arnowa-compliance-hint": {
+        "card": {
+            "title": "Compliance-Hinweis",
+            "hintRequired": "Besonderer Hinweis erforderlich",
+            "hintText": "Hinweistext",
+            "hintTextPlaceholder": "Bitte geben Sie den Hinweistext ein...",
+            "hintTextHelp": "HTML ist erlaubt, z. B. <strong>fett</strong> oder <a href='#'>Link</a>"
+        }
+    }
+}

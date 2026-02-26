@@ -1,0 +1,9 @@
+{% block sw_product_detail_specifications_custom_fields %}
+    {% parent %}
+
+    <arnowa-compliance-hint-card
+        v-if="product"
+        :product="product"
+        :key="product.id"
+    />
+{% endblock %}
